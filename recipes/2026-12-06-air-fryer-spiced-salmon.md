@@ -5,12 +5,12 @@
 - **Appliance:** Bella Pro SmartCrisp 8 qt air fryer
 - **Yield:** 3 meals, 1 spiced salmon fillet (about 5 to 6 oz raw / 4 to 5 oz cooked) and about 1/2 cup tomato-serrano relish each
 - **Hands-on time:** 5 minutes (since tomato, serranos, and onion are already chopped)
-- **Total time:** 17 minutes
+- **Total time:** 18 minutes (no thawing required)
 
 Notes before cooking:
-- **Frozen salmon from `pantry.md`:** Written for frozen salmon fillets straight from the freezer—no thawing needed. If your fillets are already thawed, reduce the air fryer cook time in Step 2 from 12 minutes to 8 minutes.
+- **Why the 4-minute bare start matters for frozen salmon:** Putting spice paste onto 0°F icy salmon makes the oil stiffen and slide off as surface frost melts, and blasting ginger-garlic paste at 400°F for the full 13 minutes scorches the spices before the frozen center finishes. Air frying the frozen fillets bare for 4 minutes first evaporates any ice glaze and warms the surface so the paste sticks cleanly and roasts without burning.
 - **Why the relish stays separate during air frying:** Putting finely chopped tomato, onion, and serrano directly in the 8 qt air fryer basket drops pieces through the crisper plate and steams the salmon. Dressing the veggies fresh in Bowl 2 keeps prep to 5 minutes and lets the spiced salmon brown cleanly.
-- **Prefer the veggies cooked instead of raw?** After mixing Bowl 2 in Step 3, microwave Bowl 2 uncovered at full power for 2 minutes (stirring at the 1-minute mark) to soften the onion and serranos into a warm relish.
+- **Prefer the veggies cooked instead of raw?** After mixing Bowl 2 in Step 2, microwave Bowl 2 uncovered at full power for 2 minutes (stirring at the 1-minute mark) to soften the onion and serranos into a warm relish.
 - **Spice level:** High (2 serrano peppers plus 1/2 tsp red chili powder and 1/4 tsp ground black pepper). For medium, skip the 1/2 tsp red chili powder in Bowl 1.
 - **Want a carb on the side?** Start 2 rice-cooker cups of basmati rice (rinsed 3 times, water to line 2) in the AROMA 8-cup rice cooker on White Rice (about 30 minutes), or warm 1 to 2 chapatis per meal in the microwave at full power for 20 seconds wrapped in a damp paper towel.
 
@@ -18,8 +18,10 @@ Notes before cooking:
 
 Exact measurements for everything, all from `pantry.md`.
 
-Bowl 1, salmon spice paste:
+Straight from the freezer:
 - 3 frozen salmon fillets (about 1 lb total, 5 to 6 oz each)
+
+Bowl 1, salmon spice paste:
 - 1 tbsp olive oil
 - 1 tbsp ginger-garlic paste
 - 1 tsp coriander powder
@@ -42,17 +44,19 @@ Bowl 2, tomato-serrano relish:
 
 One line per bowl. Everything enters the appliance or gets combined in two vessels total (approaches.md rules 7 and 8).
 
-- **Bowl 1 (spice paste, small bowl):** Measure 1 tbsp olive oil, 1 tbsp ginger-garlic paste, 1 tsp coriander powder, 1/2 tsp cumin powder, 1/2 tsp turmeric, 1/2 tsp red chili powder, 1/4 tsp ground black pepper, and 3/4 tsp salt into a small bowl and stir for 20 seconds into a smooth paste. Have the 3 frozen salmon fillets (about 1 lb total) rinsed quickly under cold water to remove any surface ice glaze and patted completely dry with a paper towel.
-- **Bowl 2 (tomato-serrano relish, medium bowl):** Into the bowl holding your already-chopped 1 large tomato (about 1 cup), 2 serrano peppers (about 2 tbsp), and 1/2 medium onion (about 1/2 cup), add 1 tsp olive oil, 1/4 tsp cumin powder, 1/2 tsp salt, and 1 tbsp lime juice (juice of 1/2 lime). Do not stir yet—you can mix it while the salmon cooks.
+- **Bowl 1 (spice paste, small bowl):** Measure 1 tbsp olive oil, 1 tbsp ginger-garlic paste, 1 tsp coriander powder, 1/2 tsp cumin powder, 1/2 tsp turmeric, 1/2 tsp red chili powder, 1/4 tsp ground black pepper, and 3/4 tsp salt into a small bowl and stir for 20 seconds into a smooth paste.
+- **Bowl 2 (tomato-serrano relish, medium bowl):** Into the bowl holding your already-chopped 1 large tomato (about 1 cup), 2 serrano peppers (about 2 tbsp), and 1/2 medium onion (about 1/2 cup), add 1 tsp olive oil, 1/4 tsp cumin powder, 1/2 tsp salt, and 1 tbsp lime juice (juice of 1/2 lime). Do not stir yet—you will mix it while the salmon starts cooking.
+- **By the air fryer:** Have the 3 frozen salmon fillets (about 1 lb total, 5 to 6 oz each) ready straight from the freezer (no rinsing or thawing needed).
 
 ## Steps
 
 Every step self-contained: restate quantity, setting, temperature, and time inside the step.
 
-1. Place the 3 dried frozen salmon fillets (about 1 lb total) skin-side down in a single layer in the Bella Pro SmartCrisp 8 qt air fryer basket with a little space between each fillet. Spoon all of Bowl 1 [1 tbsp olive oil, 1 tbsp ginger-garlic paste, 1 tsp coriander powder, 1/2 tsp cumin powder, 1/2 tsp turmeric, 1/2 tsp red chili powder, 1/4 tsp ground black pepper, 3/4 tsp salt] onto the tops and sides of the 3 fillets and rub evenly with the back of the spoon.
-2. Air fry at 400°F for 12 minutes (or 8 minutes if using thawed fillets). Do not flip midway so the fillets stay intact. The salmon is done when the edges are lightly browned and the thickest part flakes easily with a fork.
-3. While the salmon cooks, stir Bowl 2 [1 large finely chopped tomato (about 1 cup), 2 finely chopped serrano peppers (about 2 tbsp), 1/2 medium finely chopped onion (about 1/2 cup), 1 tsp olive oil, 1/4 tsp cumin powder, 1/2 tsp salt, 1 tbsp lime juice (juice of 1/2 lime)] with a spoon for 15 seconds until evenly coated. *(Optional: microwave Bowl 2 uncovered at full power for 2 minutes, stirring at 1 minute, if you want a warm, softened relish.)*
-4. Lift the 3 salmon fillets out of the air fryer basket with a spatula onto 3 plates or meal containers, and spoon about 1/2 cup of the Bowl 2 relish over each fillet right before serving (or pack the relish separately for leftover meals).
+1. Place the 3 frozen salmon fillets (about 1 lb total) straight from the freezer, skin-side down, in a single layer in the Bella Pro SmartCrisp 8 qt air fryer basket with space between each fillet. Air fry bare at 400°F for 4 minutes (do not flip) to evaporate surface ice glaze and thaw the outer layer so the spice paste sticks cleanly.
+2. While the salmon runs its first 4 minutes, stir Bowl 2 [1 large finely chopped tomato (about 1 cup), 2 finely chopped serrano peppers (about 2 tbsp), 1/2 medium finely chopped onion (about 1/2 cup), 1 tsp olive oil, 1/4 tsp cumin powder, 1/2 tsp salt, 1 tbsp lime juice (juice of 1/2 lime)] with a spoon for 15 seconds until evenly coated. *(Optional: microwave Bowl 2 uncovered at full power for 2 minutes, stirring at the 1-minute mark, if you prefer a warm, softened relish.)*
+3. Pull the air fryer basket out. Spoon all of Bowl 1 [1 tbsp olive oil, 1 tbsp ginger-garlic paste, 1 tsp coriander powder, 1/2 tsp cumin powder, 1/2 tsp turmeric, 1/2 tsp red chili powder, 1/4 tsp ground black pepper, 3/4 tsp salt] onto the tops of the 3 warm-surfaced salmon fillets and spread evenly with the back of the spoon.
+4. Return the basket and air fry at 400°F for 9 minutes (do not flip midway so the fillets stay intact). The salmon is done when the spice crust is fragrant and lightly browned at the edges and the thickest center flakes easily with a fork (if your fillets are thicker than 1 inch, air fry for 2 minutes more at 400°F).
+5. Lift the 3 salmon fillets out of the air fryer basket with a spatula onto 3 plates or meal containers, and spoon about 1/2 cup of the Bowl 2 relish over each fillet right before serving (or pack the relish separately for leftover meals).
 
 ## Storage and reheating
 
