@@ -2,7 +2,7 @@
 
 Everything currently in the kitchen. **This is the source of truth for recipes.** If it is not listed here, assume it is not available.
 
-_Last updated: 2026-11-15_
+_Last updated: 2026-12-07_
 
 ## Ground spices
 
@@ -43,7 +43,6 @@ _Last updated: 2026-11-15_
 - Frozen salmon
 - Eggs (18-count carton)
 - Firm tofu
-- Yogurt
 - Cottage cheese
 - Unsalted butter (8 oz)
 
@@ -55,7 +54,7 @@ _Last updated: 2026-11-15_
 
 ## Fresh produce
 
-- Parsley
+- Cilantro
 - Lemons
 - Limes
 - Red onions (3 lb bag, full)
@@ -87,6 +86,7 @@ _Last updated: 2026-11-15_
 - Sugar
 - Grape tomatoes
 - Frozen shrimp
-- Cilantro
+- Parsley
+- Yogurt
 
 _Move items between sections as you shop and cook. Update the date at the top each time._
