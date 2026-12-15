@@ -2,7 +2,7 @@
 
 Everything currently in the kitchen. **This is the source of truth for recipes.** If it is not listed here, assume it is not available.
 
-_Last updated: 2026-12-07_
+_Last updated: 2026-12-14_
 
 ## Ground spices
 
@@ -39,6 +39,7 @@ _Last updated: 2026-12-07_
 ## Proteins and dairy
 
 - Boneless skinless chicken thighs (2 lb)
+- Frozen chicken wings (Tyson split wings, frozen unwashed in Ziploc bag)
 - Frozen pompano (thinly sliced)
 - Frozen salmon
 - Eggs (18-count carton)
